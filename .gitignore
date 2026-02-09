@@ -1,0 +1,39 @@
+# Виртуальные окружения
+venv/
+env/
+.venv/
+__pycache__/
+
+# Файлы кэша Python
+*.py[cod]
+*$py.class
+*.so
+.Python
+
+# Дистрибутивы/установщики
+pip-log.txt
+pip-delete-this-directory.txt
+
+# Единицы и отчеты тестирования
+.pytest_cache/
+.coverage
+htmlcov/
+
+# VS Code настройки
+.vscode/
+!.vscode/settings.json
+!.vscode/tasks.json
+!.vscode/launch.json
+!.vscode/extensions.json
+
+# Системные файлы
+.DS_Store
+Thumbs.db
+
+# Файлы IDE
+*.swp
+*.swo
+
+# Логи и временные файлы
+*.log
+*.tmp
