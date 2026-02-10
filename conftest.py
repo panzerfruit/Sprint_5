@@ -5,6 +5,6 @@ from selenium.webdriver.chrome.options import Options
 # Фикстура для создания и закрытия браузера Chrome под каждый тест
 @pytest.fixture
 def driver():
-    driver = webdriver.Firefox()
+    driver = webdriver.Chrome()
     yield driver
     driver.quit()

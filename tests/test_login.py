@@ -33,7 +33,7 @@ def test_login_from_registration_form(driver): # Тест входа из фор
 
 
 def test_login_from_recovery_form(driver): # Тест входа из формы восстановления пароля
-    new_password = "55501234"
+    new_password = "3284e7fd-1628-475c-83b2-a9d1b0f5e2a7"
     driver.get(BASE_URL)
     WebDriverWait(driver, 10).until(EC.visibility_of_element_located(Locators.LOGIN_BUTTON_MAIN))
     driver.find_element(*Locators.PERSONAL_CABINET_LINK).click()
